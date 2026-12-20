@@ -30,6 +30,7 @@ export default function RootLayout() {
       >
         <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
         <Stack.Screen name="brand/[id]" options={{ title: 'Scorecard' }} />
+        <Stack.Screen name="methodology" options={{ title: 'How we score' }} />
       </Stack>
     </>
   );

@@ -1,0 +1,1 @@
+export const CONTACT_EMAIL = 'joy.eden.ashby@gmail.com';

@@ -1,0 +1,2 @@
+name,aliases,category,price_tier,tier_note,website,labor_supplier_list,labor_living_wage,labor_third_party,labor_worker_voice,labor_remediation,labor_code_of_conduct,labor_penalty,mat_preferred_fiber_pct,mat_virgin_synthetics_plan,mat_certified,mat_circularity,mat_durability,env_emissions,env_validated_target,env_chemicals,env_water,env_annual_report,env_transparency_index,summary_notes,reviewed_on
+EXAMPLE Brand (ignored),example brand,Basics,2,"Average of 5 basics on 2026-12-07",https://example.com,1,0,0,0,0,1,0,25,0,1,0,0,1,0,0,0,1,0,"Example row only",2026-12-07
