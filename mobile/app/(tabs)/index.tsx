@@ -28,7 +28,7 @@ export default function SearchScreen() {
         const data = await searchBrands(query, tier);
         if (!cancelled) setBrands(data);
       } catch {
-        if (!cancelled) setError("Can't reach the Ethos API. Is the backend running and is your phone on the same Wi-Fi?");
+        if (!cancelled) setError('Cannot reach the Ethos API. Is the backend running, and is your phone on the same Wi-Fi?');
       } finally {
         if (!cancelled) setLoading(false);
       }
@@ -41,6 +41,9 @@ export default function SearchScreen() {
       <View style={s.header}>
         <Text style={s.title}>Ethos Index</Text>
         <Text style={s.tagline}>Scan the tag. Know the story.</Text>
+        <Pressable onPress={() => router.push('/methodology')}>
+          <Text style={s.how}>How we score</Text>
+        </Pressable>
       </View>
       <TextInput
         style={s.input}
@@ -99,6 +102,7 @@ const s = StyleSheet.create({
   header: { paddingHorizontal: 16, paddingTop: 8 },
   title: { fontFamily: fonts.display, fontSize: 34, color: colors.brown },
   tagline: { fontFamily: fonts.body, fontSize: 16, color: colors.muted },
+  how: { fontFamily: fonts.bold, fontSize: 15, color: colors.teal, textDecorationLine: 'underline', marginTop: 6 },
   input: {
     margin: 16, marginBottom: 8, backgroundColor: colors.card, borderRadius: 12,
     paddingHorizontal: 14, paddingVertical: 12, fontFamily: fonts.body, fontSize: 17, color: colors.brown,
